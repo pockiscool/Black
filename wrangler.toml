@@ -1,0 +1,11 @@
+name = "bbm-classic-webchat"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+[[durable_objects.bindings]]
+name = "BBM_HUB"
+class_name = "BbmHub"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["BbmHub"]
